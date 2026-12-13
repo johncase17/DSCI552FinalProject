@@ -1,0 +1,8 @@
+tensorflow
+keras.applications
+opencv-python
+pandas
+matplotlib
+seaborn
+numpy
+scikit-learn
